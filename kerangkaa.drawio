@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="2">
   <diagram name="Page-1" id="0Yt8DBVX8V48Xji4n_i_">
-    <mxGraphModel dx="1215" dy="1004" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="875" dy="1378" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -208,95 +208,95 @@
             </mxGeometry>
           </mxCell>
         </UserObject>
+        <mxCell id="i8fg4fASbacZHRd03xYe-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;" value="Seberapa besar degradasi performa?" vertex="1">
+          <mxGeometry height="94" width="94" x="1635" y="1494" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;" value="RQ" vertex="1">
+          <mxGeometry height="30" width="120" x="1733" y="1441" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;" value="Apakah fragility teramplifikasi pada t+1 &amp;amp; t+3?" vertex="1">
+          <mxGeometry height="94" width="94" x="1746" y="1494" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-4" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;" value="Model mana lebih robust?" vertex="1">
+          <mxGeometry height="94" width="94" x="1853" y="1494" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Hipothesis" vertex="1">
+          <mxGeometry height="30" width="120" x="1732.5" y="1847" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="H1: FI &amp;gt;1.0(degradasi)" vertex="1">
+          <mxGeometry height="44" width="163" x="1624.5" y="1887" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="H2: FI_t3 &amp;gt; FI_t1(amplifikasi)" vertex="1">
+          <mxGeometry height="44" width="163" x="1798.5" y="1888" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="H3: FI_ARIMAX != FI_RF" vertex="1">
+          <mxGeometry height="44" width="163" x="1713.5" y="1945" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-9" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=14;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1792.5" y="1593" as="sourcePoint" />
+            <mxPoint x="1792.5" y="1645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="Metodologi" vertex="1">
+          <mxGeometry height="30" width="120" x="1739.5" y="1657" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="ARIMAX vs RF" vertex="1">
+          <mxGeometry height="44" width="163" x="1624.5" y="1698" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Fixed train, WFW no-refit" vertex="1">
+          <mxGeometry height="44" width="163" x="1798.5" y="1698" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="DM test" vertex="1">
+          <mxGeometry height="27" width="163" x="1624.5" y="1752" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-14" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=14;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1792.5" y="1790" as="sourcePoint" />
+            <mxPoint x="1792.5" y="1842" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="FI" vertex="1">
+          <mxGeometry height="27" width="163" x="1798.5" y="1752" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=#ffffff;fontSize=14;" value="Literatur" vertex="1">
+          <mxGeometry height="30" width="120" x="1646" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-17" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=14;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1706" y="1391" as="sourcePoint" />
+            <mxPoint x="1706" y="1443" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Fragility(Taleb, 2007)" vertex="1">
+          <mxGeometry height="30" width="168" x="1631" y="1277" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Tidak ada&amp;nbsp; OOD + fragility pada konteks prediksi inflasi Indonesia" vertex="1">
+          <mxGeometry height="92" width="120" x="1837" y="1287" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Distribution Shift(Gama, 2014)" vertex="1">
+          <mxGeometry height="44" width="175" x="1631" y="1358" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="Gap" vertex="1">
+          <mxGeometry height="30" width="120" x="1837" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-22" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=14;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1896.5" y="1385" as="sourcePoint" />
+            <mxPoint x="1896.5" y="1437" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i8fg4fASbacZHRd03xYe-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="ML vs statistik(medeiros, 2021)" vertex="1">
+          <mxGeometry height="37" width="194" x="1620" y="1314" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="1Lyv57WFXgksXJc-KOGR" name="Page-2">
-    <mxGraphModel dx="948" dy="1009" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="-131" dy="1454" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="rqyFgtBE74dpZNewsQPn-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;" value="Seberapa besar degradasi performa?" vertex="1">
-          <mxGeometry height="94" width="94" x="120" y="22" as="geometry" />
-        </mxCell>
-        <mxCell id="rqyFgtBE74dpZNewsQPn-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;" value="RQ" vertex="1">
-          <mxGeometry height="30" width="120" x="218" y="-31" as="geometry" />
-        </mxCell>
-        <mxCell id="rqyFgtBE74dpZNewsQPn-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;" value="Apakah fragility teramplifikasi pada t+1 &amp;amp; t+3?" vertex="1">
-          <mxGeometry height="94" width="94" x="231" y="22" as="geometry" />
-        </mxCell>
-        <mxCell id="rqyFgtBE74dpZNewsQPn-4" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;" value="Model mana lebih robust?" vertex="1">
-          <mxGeometry height="94" width="94" x="338" y="22" as="geometry" />
-        </mxCell>
-        <mxCell id="rqyFgtBE74dpZNewsQPn-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Hipothesis" vertex="1">
-          <mxGeometry height="30" width="120" x="217.5" y="375" as="geometry" />
-        </mxCell>
-        <mxCell id="rqyFgtBE74dpZNewsQPn-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="H1: FI &amp;gt;1.0(degradasi)" vertex="1">
-          <mxGeometry height="44" width="163" x="109.5" y="415" as="geometry" />
-        </mxCell>
-        <mxCell id="rqyFgtBE74dpZNewsQPn-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="H2: FI_t3 &amp;gt; FI_t1(amplifikasi)" vertex="1">
-          <mxGeometry height="44" width="163" x="283.5" y="416" as="geometry" />
-        </mxCell>
-        <mxCell id="rqyFgtBE74dpZNewsQPn-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="H3: FI_ARIMAX != FI_RF" vertex="1">
-          <mxGeometry height="44" width="163" x="198.5" y="473" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-1" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=14;startSize=8;endSize=8;curved=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="277.5" y="121" as="sourcePoint" />
-            <mxPoint x="277.5" y="173" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="Metodologi" vertex="1">
-          <mxGeometry height="30" width="120" x="224.5" y="185" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="ARIMAX vs RF" vertex="1">
-          <mxGeometry height="44" width="163" x="109.5" y="226" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Fixed train, WFW no-refit" vertex="1">
-          <mxGeometry height="44" width="163" x="283.5" y="226" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="DM test" vertex="1">
-          <mxGeometry height="27" width="163" x="109.5" y="280" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-13" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=14;startSize=8;endSize=8;curved=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="277.5" y="318" as="sourcePoint" />
-            <mxPoint x="277.5" y="370" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="FI" vertex="1">
-          <mxGeometry height="27" width="163" x="283.5" y="280" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=#ffffff;fontSize=14;" value="Literatur" vertex="1">
-          <mxGeometry height="30" width="120" x="131" y="-232" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-22" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=14;startSize=8;endSize=8;curved=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="191" y="-81" as="sourcePoint" />
-            <mxPoint x="191" y="-29" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Fragility(Taleb, 2007)" vertex="1">
-          <mxGeometry height="30" width="168" x="116" y="-195" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Tidak ada&amp;nbsp; OOD + fragility pada konteks prediksi inflasi Indonesia" vertex="1">
-          <mxGeometry height="92" width="120" x="322" y="-185" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Distribution Shift(Gama, 2014)" vertex="1">
-          <mxGeometry height="44" width="175" x="116" y="-114" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="Gap" vertex="1">
-          <mxGeometry height="30" width="120" x="322" y="-232" as="geometry" />
-        </mxCell>
-        <mxCell id="smZsJCUJ3763OxHhCtnQ-29" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fontSize=14;startSize=8;endSize=8;curved=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="381.5" y="-87" as="sourcePoint" />
-            <mxPoint x="381.5" y="-35" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="dgeAp_EsLOwZ7FTMPexu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="ML vs statistik(medeiros, 2021)" vertex="1">
-          <mxGeometry height="37" width="194" x="105" y="-158" as="geometry" />
-        </mxCell>
         <mxCell id="dgeAp_EsLOwZ7FTMPexu-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=14;fillColor=#f8cecc;strokeColor=#b85450;" value="Seberapa besar degradasi performa?" vertex="1">
           <mxGeometry height="94" width="94" x="1368" y="-187" as="geometry" />
         </mxCell>
